@@ -1,0 +1,17 @@
+# Ignore all data folders
+raw_data/
+cleaned_data/
+
+# Ignore zip files
+*.zip
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
